@@ -63,6 +63,13 @@ export const empresa = {
       foto: "/images/lucas.jpg",
       alt: "Foto de Lucas Almeida",
       descricao: "Começou sua trajetória na área de design, desenvolvendo interesse pela criação de interfaces digitais e buscando criar experiências visuais claras e agradáveis para os usuários."
+    },
+    {
+      nome: "Yslane Michele Oliveira",
+      cargo: "Analista de Segurança da Informação",
+      foto: "/images/yslane.jpg",
+      alt: "foto de Yslane Michele",
+      descricao: "Iniciou sua trajetória com o propósito de transformar ideias em soluções tecnológicas, buscando unir criatividade, inovação e praticidade no desenvolvimento de ferramentas que facilitam o cotidiano dos profissionais."
     }
   ]
 };
