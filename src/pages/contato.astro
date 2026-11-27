@@ -10,6 +10,15 @@ import { empresa } from '../data/empresa.js';
 >
 	<section class="secao">
 		<div class="container">
+			 <section class="fachada">
+           <img 
+            src="/images/fachada.png" 
+            alt="Fachada da sede da Wera Concept"
+           />
+         </section>
+
+
+
 			<div class="cabecalho-secao">
 				<h1>Fale Conosco</h1>
 				<p>Deseja construir uma solução de software sob medida para o seu negócio? Entre em contato com a {empresa.nome}!</p>
@@ -69,4 +78,20 @@ import { empresa } from '../data/empresa.js';
 	.grid-contato p:last-child {
 		margin-bottom: 0;
 	}
+
+	.fachada {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin: 2px auto 40px auto;
+	}
+
+	.fachada img {
+		width: 60%;
+		width: 902px;
+		height: auto;
+		border-radius: 10px;
+		border: 2px solid var(--cor-secundaria);
+	}
+
 </style>
