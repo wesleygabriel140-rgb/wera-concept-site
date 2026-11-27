@@ -13,3 +13,4 @@ Transformar a prática jurídica por meio da tecnologia, oferecendo softwares in
 - **Wesley Gabriel** — Diretor Geral e Desenvolvedor de Back-end
 - **Raissa Nicole** — Gerente de Tecnologia e Administradora de Banco de Dados 
 - **Lucas Almeida** — Designer de UI/UX
+- **Yslane Michele** — Analista de Segurança da Informação
